@@ -4,7 +4,7 @@ Generic File Monitor is a project developed to check for file anomalies based on
 ## Prerequisites
 *   Have Python 3.6 installed 
     *   Use Anaconda https://www.continuum.io/downloads
-*   service_jiraapi currently runs the following scheduled tasks: 
+*   (**IGNORE THIS IF NOT IN PRODUCTION**) service_jiraapi currently runs the following scheduled tasks: 
     *   CSVGetter.ps1 on **REDACTED** every 5 minutes indefinitely
         *   The service account must have admin access to **REDACTED**
     *   DB_filelist.ps1 on **REDACTED** every 5 minutes indefinitely
@@ -20,3 +20,5 @@ Generic File Monitor is a project developed to check for file anomalies based on
     *	python "\Generic-File-Monitor-master\flaskServer.py"
 1.	If any dependency errors appear do the following: 
     *	pip install \<package name\>
+1.   Access the Flask server at localhost:8080/ or 0.0.0.0:8080/
+    *   /?days=30 /counter /date?date=2017-05-21
