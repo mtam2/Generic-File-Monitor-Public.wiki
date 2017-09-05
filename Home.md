@@ -20,5 +20,5 @@ Generic File Monitor is a project developed to check for file anomalies based on
     *	python "\Generic-File-Monitor-master\flaskServer.py"
 1.	If any dependency errors appear do the following: 
     *	pip install \<package name\>
-1.   Access the Flask server at localhost:8080/ or 0.0.0.0:8080/
+1.  Access the Flask server at localhost:8080/ or 0.0.0.0:8080/
     *   /?days=30 /counter /date?date=2017-05-21
